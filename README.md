@@ -88,3 +88,38 @@ Mood-music-recommender/
 ## 📄 License
 
 Licensed under the [MIT License](LICENSE).
+
+
+---
+
+## 🧠 How It Works
+
+1. **Capture** — your webcam feed is read locally (OpenCV in `inference.py`, Streamlit camera input in `app.py`).
+2. **Landmarks** — MediaPipe Holistic extracts face, hand, and pose landmarks from each frame.
+3. **Emotion decision** — two signals are combined: a Keras neural network (`model.h5`, trained on landmark datasets in `data/`) and scale-invariant Facial Action Unit + gesture rules. The rules catch expressive cases (raised hands → Energy, hand on forehead → Not OK) that a pure classifier tends to miss.
+4. **Recommendation** — the detected mood is matched with your saved preferences (favourite actors/singers and language, persisted locally) to build one-click YouTube, YouTube Music, and Spotify recommendations.
+
+## 🔒 Privacy
+
+All webcam processing happens **on your own machine**. Frames are analyzed locally by MediaPipe and the Keras model; no video or images are uploaded anywhere. Your saved actor/language preferences are stored locally in `data/`.
+
+## 🔁 Retraining the Model
+
+Want the classifier tuned to your own expressions?
+
+```bash
+# 1. Record landmark samples for each emotion with your webcam
+python data_collection.py
+
+# 2. Train the neural network (writes model.h5 and labels.npy)
+python train.py
+
+# 3. Try the standalone detector
+python inference.py
+```
+
+## 🛠️ Troubleshooting
+
+- **Webcam not detected** — close other apps using the camera, and check your OS camera-permission settings for Python/Streamlit.
+- **Model errors on startup** — make sure `model.h5` and `labels.npy` are in the project root, and that dependencies match `requirements.txt` (the pins matter: MediaPipe/Keras versions are sensitive).
+- **Recommendations feel off** — reset your saved preferences by clearing the history data in `data/`, then pick your favourite actor/language again in the app.
