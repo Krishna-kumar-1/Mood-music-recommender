@@ -1,0 +1,16 @@
+[theme]
+base = "dark"
+primaryColor = "#FF6F91"
+backgroundColor = "#0E0B16"
+secondaryBackgroundColor = "#191425"
+textColor = "#F3EEFA"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+address = "localhost"  # only this computer can open the page
+fileWatcherType = "none"

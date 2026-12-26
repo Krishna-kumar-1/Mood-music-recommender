@@ -28,6 +28,8 @@ where py >nul 2>nul
 if %ERRORLEVEL% EQU 0 (
     py -3.11 -m venv "%VENV_DIR%" 2>nul
     if exist "%VENV_PYTHON%" goto :LAUNCH
+    py -3.12 -m venv "%VENV_DIR%" 2>nul
+    if exist "%VENV_PYTHON%" goto :LAUNCH
     py -3.10 -m venv "%VENV_DIR%" 2>nul
     if exist "%VENV_PYTHON%" goto :LAUNCH
     py -3 -m venv "%VENV_DIR%" 2>nul
@@ -40,7 +42,7 @@ if %ERRORLEVEL% EQU 0 (
     if exist "%VENV_PYTHON%" goto :LAUNCH
 )
 
-echo [ERROR] Python was not found. Please install Python 3.10 or 3.11.
+echo [ERROR] Python was not found. Please install Python 3.10, 3.11 or 3.12.
 pause
 exit /b 1
 
