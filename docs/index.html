@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mood Music: your face picks the next song</title>
+<meta name="description" content="Reads your expression in the browser, places it on a mood map and builds a playlist from there. Nothing leaves your device.">
+<meta name="theme-color" content="#0E0B16">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23191425'/%3E%3Cg fill='%23FF6F91'%3E%3Crect x='6' y='13' width='3' height='6' rx='1.5'/%3E%3Crect x='11' y='9' width='3' height='14' rx='1.5'/%3E%3Crect x='16' y='6' width='3' height='20' rx='1.5'/%3E%3Crect x='21' y='11' width='3' height='10' rx='1.5'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="glow" aria-hidden="true"></div>
+<header>
+  <div class="brand"><i></i><i></i><i></i><i></i><i></i><b>Mood Music</b></div>
+  <a class="quiet" href="https://github.com/Krishna-kumar-1/Mood-music-recommender">Code on GitHub</a>
+</header>
+<main>
+  <section class="stage-side">
+    <div class="stage" id="stage">
+      <canvas id="view" width="960" height="720" aria-label="Camera picture with the face mesh"></canvas>
+      <div class="intro" id="intro">
+        <h1>Your face picks the next song.</h1>
+        <p>Smile, frown or drop your jaw. The playlist follows.</p>
+        <div class="buttons">
+          <button class="main" id="camera">Use my camera</button>
+          <button id="film">Watch it work on a 3D face</button>
+        </div>
+        <p class="small">The picture is read inside this page. It is never stored or sent.</p>
+      </div>
+      <div class="now" id="now" hidden><span id="emoji"></span><div><strong id="mood"></strong><small id="reason"></small></div></div>
+      <button class="stop" id="stop" hidden>Stop</button>
+    </div>
+    <div class="numbers" id="numbers" hidden>
+      <div><span>Smile</span><b id="n-smile"></b></div>
+      <div><span>Jaw</span><b id="n-jaw"></b></div>
+      <div><span>Brows</span><b id="n-brow"></b></div>
+      <div><span>Head tilt</span><b id="n-roll"></b></div>
+    </div>
+    <div class="moods" id="moods" role="group" aria-label="Choose a mood yourself"></div>
+    <canvas id="map" width="1040" height="560" role="img" aria-label="Mood map: happier to the right, more energy to the top"></canvas>
+  </section>
+  <section class="music-side">
+    <div class="wishes">
+      <label>Language<select id="language"></select></label>
+      <label>Singer or film star<select id="star"></select></label>
+      <label>Open songs in<select id="platform"><option>YouTube</option><option>YouTube Music</option><option>Spotify</option></select></label>
+    </div>
+    <div class="switch" role="group" aria-label="Where should the music take you?">
+      <button id="stay" aria-pressed="true">Stay in this mood</button>
+      <button id="lift" aria-pressed="false">Lift me up</button>
+    </div>
+    <div class="listhead"><h2 id="title"></h2><label class="hold"><input type="checkbox" id="hold"> Hold</label><button id="again">New songs</button></div>
+    <ol id="songs"></ol>
+  </section>
+</main>
+<footer>
+  <p>Runs on MediaPipe Face Mesh and a small neural network of its own. The desktop app also reads your hands and can learn your face. <a href="https://github.com/Krishna-kumar-1/Mood-music-recommender">How it works</a></p>
+</footer>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

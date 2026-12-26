@@ -1,26 +1,27 @@
-# Python virtual environments
-venv/
-env/
-ENV/
-.venv/
-
-# Byte-compiled / cache files
+# Python
 __pycache__/
 *.py[cod]
-*$py.class
-*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
 
-# Large media files (>100MB exceeds GitHub limit)
+# Yours, not the repository's: what you like, what your face looks like, photos used for training
+data/*
+!data/synthetic_faces.npz
+
+# The Windows shortcut holds the paths of the computer that made it
+*.lnk
+
+# Video, except the clip of the browser demo
 *.mp4
 *.avi
 *.mov
 *.mkv
+!docs/media/*.mp4
 
-# Temporary runtime files
-emotion.npy
-.npy
-
-# IDE / OS files
+# Editors and systems
 .vscode/
 .idea/
 .DS_Store

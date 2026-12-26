@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" role="img" aria-label="Right answers on people the app had never seen, averaged over five moods. Photos: before 29 percent, now 60 percent. Synthetic people: before 42 percent, now 80 percent. Guessing would give 20 percent.">
+<text x="0" y="28" font-size="25" font-weight="700" fill="#1F2328">Right answers on people it never saw</text><text x="0" y="58" font-size="19" fill="#59636E">Average over five moods. Guessing gives 20%.</text>
+<text x="0" y="114" font-size="20" font-weight="600" fill="#1F2328">13,353 photos of strangers</text>
+<path d="M0,128h173.56a5,5 0 0 1 5,5v26a5,5 0 0 1 -5,5h-173.56z" fill="#AEB5C1"/>
+<text x="189" y="153" font-size="21" fill="#1F2328"><tspan font-weight="700">29%</tspan> <tspan fill="#59636E">before</tspan></text>
+<path d="M0,170h370.1a5,5 0 0 1 5,5v26a5,5 0 0 1 -5,5h-370.1z" fill="#C2306B"/>
+<text x="385" y="195" font-size="21" fill="#1F2328"><tspan font-weight="700">60%</tspan> <tspan fill="#59636E">now</tspan></text>
+<line x1="124.0" x2="124.0" y1="123" y2="211" stroke="#1F2328" stroke-opacity=".6" stroke-width="1.5"/>
+<text x="0" y="272" font-size="20" font-weight="600" fill="#1F2328">1,100 synthetic people</text>
+<path d="M0,286h252.92000000000002a5,5 0 0 1 5,5v26a5,5 0 0 1 -5,5h-252.92000000000002z" fill="#AEB5C1"/>
+<text x="268" y="311" font-size="21" fill="#1F2328"><tspan font-weight="700">42%</tspan> <tspan fill="#59636E">before</tspan></text>
+<path d="M0,328h491.0a5,5 0 0 1 5,5v26a5,5 0 0 1 -5,5h-491.0z" fill="#C2306B"/>
+<text x="506" y="353" font-size="21" fill="#1F2328"><tspan font-weight="700">80%</tspan> <tspan fill="#59636E">now</tspan></text>
+<line x1="124.0" x2="124.0" y1="281" y2="369" stroke="#1F2328" stroke-opacity=".6" stroke-width="1.5"/>
+<text x="124.0" y="402" text-anchor="middle" font-size="18" fill="#59636E">guessing</text>
+</svg>

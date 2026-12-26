@@ -1,0 +1,243 @@
+title,artists,film,actors,language,valence,energy,tags
+Kal Ho Naa Ho,Sonu Nigam,Kal Ho Naa Ho,Shah Rukh Khan;Preity Zinta;Saif Ali Khan,Hindi,.35,.35,sad
+Tum Hi Ho,Arijit Singh,Aashiqui 2,Aditya Roy Kapur;Shraddha Kapoor,Hindi,.30,.38,romantic;sad
+Channa Mereya,Arijit Singh,Ae Dil Hai Mushkil,Ranbir Kapoor;Anushka Sharma,Hindi,.18,.42,sad
+Ae Dil Hai Mushkil,Arijit Singh,Ae Dil Hai Mushkil,Ranbir Kapoor;Anushka Sharma,Hindi,.24,.46,sad
+Agar Tum Saath Ho,Alka Yagnik;Arijit Singh,Tamasha,Ranbir Kapoor;Deepika Padukone,Hindi,.14,.26,sad
+Tujhe Kitna Chahne Lage,Arijit Singh,Kabir Singh,Shahid Kapoor;Kiara Advani,Hindi,.20,.36,sad
+Bekhayali,Sachet Tandon,Kabir Singh,Shahid Kapoor;Kiara Advani,Hindi,.14,.62,sad;angry
+Kesariya,Arijit Singh,Brahmastra,Ranbir Kapoor;Alia Bhatt,Hindi,.75,.50,romantic
+Ilahi,Arijit Singh,Yeh Jawaani Hai Deewani,Ranbir Kapoor,Hindi,.85,.66,travel
+Badtameez Dil,Benny Dayal;Shefali Alvares,Yeh Jawaani Hai Deewani,Ranbir Kapoor;Deepika Padukone,Hindi,.92,.92,dance
+Balam Pichkari,Vishal Dadlani;Shalmali Kholgade,Yeh Jawaani Hai Deewani,Ranbir Kapoor;Deepika Padukone,Hindi,.93,.90,dance
+Kabira,Rekha Bhardwaj;Tochi Raina,Yeh Jawaani Hai Deewani,Ranbir Kapoor;Deepika Padukone,Hindi,.40,.36,calm
+Chaiyya Chaiyya,Sukhwinder Singh;Sapna Awasthi,Dil Se..,Shah Rukh Khan;Malaika Arora,Hindi,.85,.88,dance
+Chak De! India,Sukhwinder Singh;Salim Merchant,Chak De! India,Shah Rukh Khan,Hindi,.75,.95,workout
+Jhoome Jo Pathaan,Arijit Singh;Sukriti Kakar,Pathaan,Shah Rukh Khan;Deepika Padukone,Hindi,.90,.90,dance
+Zinda Banda,Anirudh Ravichander,Jawan,Shah Rukh Khan,Hindi,.86,.95,dance
+Chaleya,Arijit Singh;Shilpa Rao,Jawan,Shah Rukh Khan;Nayanthara,Hindi,.80,.60,romantic
+Gerua,Arijit Singh;Antara Mitra,Dilwale,Shah Rukh Khan;Kajol,Hindi,.70,.45,romantic
+Love You Zindagi,Jasleen Royal;Amit Trivedi,Dear Zindagi,Alia Bhatt;Shah Rukh Khan,Hindi,.84,.50,calm
+Zinda,Siddharth Mahadevan,Bhaag Milkha Bhaag,Farhan Akhtar,Hindi,.70,.95,workout
+Kar Har Maidaan Fateh,Sukhwinder Singh;Shreya Ghoshal,Sanju,Ranbir Kapoor,Hindi,.60,.80,workout
+Apna Time Aayega,Ranveer Singh,Gully Boy,Ranveer Singh,Hindi,.55,.90,workout
+Malhari,Vishal Dadlani,Bajirao Mastani,Ranveer Singh,Hindi,.80,.95,dance
+Deewani Mastani,Shreya Ghoshal,Bajirao Mastani,Deepika Padukone;Ranveer Singh,Hindi,.62,.55,romantic
+Dangal,Daler Mehndi,Dangal,Aamir Khan,Hindi,.55,.95,workout
+Sultan,Sukhwinder Singh;Shadab Faridi,Sultan,Salman Khan,Hindi,.55,.93,workout
+Jag Ghoomeya,Rahat Fateh Ali Khan,Sultan,Salman Khan;Anushka Sharma,Hindi,.66,.40,romantic
+Jumme Ki Raat,Mika Singh;Palak Muchhal,Kick,Salman Khan;Jacqueline Fernandez,Hindi,.86,.92,dance
+Tere Mast Mast Do Nain,Rahat Fateh Ali Khan,Dabangg,Salman Khan;Sonakshi Sinha,Hindi,.70,.45,romantic
+Dil Diyan Gallan,Atif Aslam,Tiger Zinda Hai,Salman Khan;Katrina Kaif,Hindi,.70,.40,romantic
+Ghungroo,Arijit Singh;Shilpa Rao,War,Hrithik Roshan;Vaani Kapoor,Hindi,.86,.85,dance
+Ek Pal Ka Jeena,Lucky Ali,Kaho Naa... Pyaar Hai,Hrithik Roshan,Hindi,.78,.80,dance
+Senorita,Farhan Akhtar;Hrithik Roshan;Abhay Deol,Zindagi Na Milegi Dobara,Hrithik Roshan;Farhan Akhtar;Abhay Deol,Hindi,.92,.85,dance
+Khaabon Ke Parinday,Mohit Chauhan;Alyssa Mendonsa,Zindagi Na Milegi Dobara,Hrithik Roshan;Katrina Kaif,Hindi,.70,.30,calm;travel
+Lakshya,Shankar Mahadevan,Lakshya,Hrithik Roshan,Hindi,.70,.90,workout
+Tum Se Hi,Mohit Chauhan,Jab We Met,Shahid Kapoor;Kareena Kapoor,Hindi,.70,.45,romantic
+Mauja Hi Mauja,Mika Singh,Jab We Met,Shahid Kapoor;Kareena Kapoor,Hindi,.95,.92,dance
+Kun Faya Kun,A.R. Rahman;Javed Ali;Mohit Chauhan,Rockstar,Ranbir Kapoor,Hindi,.52,.30,calm
+Sadda Haq,Mohit Chauhan,Rockstar,Ranbir Kapoor,Hindi,.32,.95,angry
+Phir Se Ud Chala,Mohit Chauhan,Rockstar,Ranbir Kapoor,Hindi,.60,.36,calm;travel
+Phir Le Aya Dil,Rekha Bhardwaj,Barfi!,Ranbir Kapoor,Hindi,.20,.20,sad
+Iktara,Kavita Seth,Wake Up Sid,Ranbir Kapoor;Konkona Sen Sharma,Hindi,.64,.40,calm
+Luka Chuppi,Lata Mangeshkar;A.R. Rahman,Rang De Basanti,Aamir Khan,Hindi,.12,.20,sad
+Rang De Basanti,Daler Mehndi;K.S. Chithra,Rang De Basanti,Aamir Khan,Hindi,.85,.90,dance
+Maa,Shankar Mahadevan,Taare Zameen Par,Aamir Khan,Hindi,.15,.20,sad
+Aal Izz Well,Sonu Nigam;Swanand Kirkire;Shaan,3 Idiots,Aamir Khan;R. Madhavan;Sharman Joshi,Hindi,.93,.80,dance
+Give Me Some Sunshine,Suraj Jagan;Sharman Joshi,3 Idiots,Aamir Khan;Sharman Joshi,Hindi,.46,.36,calm
+Raataan Lambiyan,Jubin Nautiyal;Asees Kaur,Shershaah,Sidharth Malhotra;Kiara Advani,Hindi,.66,.40,romantic
+Teri Mitti,B Praak,Kesari,Akshay Kumar,Hindi,.16,.40,sad
+Main Khiladi Tu Anari,Udit Narayan;Abhijeet,Main Khiladi Tu Anari,Akshay Kumar;Saif Ali Khan,Hindi,.90,.85,dance
+Teri Ore,Rahat Fateh Ali Khan;Shreya Ghoshal,Singh Is Kinng,Akshay Kumar;Katrina Kaif,Hindi,.70,.50,romantic
+Khairiyat,Arijit Singh,Chhichhore,Sushant Singh Rajput;Shraddha Kapoor,Hindi,.36,.40,sad;romantic
+Namo Namo,Amit Trivedi,Kedarnath,Sushant Singh Rajput,Hindi,.60,.46,calm;travel
+Dil Chahta Hai,Shankar Mahadevan,Dil Chahta Hai,Aamir Khan;Saif Ali Khan;Akshaye Khanna,Hindi,.86,.70,travel
+Tera Hone Laga Hoon,Atif Aslam;Alisha Chinai,Ajab Prem Ki Ghazab Kahani,Ranbir Kapoor;Katrina Kaif,Hindi,.75,.50,romantic
+Jeene Laga Hoon,Atif Aslam;Shreya Ghoshal,Ramaiya Vastavaiya,Girish Kumar;Shruti Haasan,Hindi,.75,.46,romantic
+Sunn Raha Hai,Ankit Tiwari,Aashiqui 2,Aditya Roy Kapur;Shraddha Kapoor,Hindi,.15,.60,sad
+Mere Sapno Ki Rani,Kishore Kumar,Aradhana,Rajesh Khanna;Sharmila Tagore,Hindi,.88,.60,travel
+Zindagi Ek Safar Hai Suhana,Kishore Kumar,Andaz,Rajesh Khanna,Hindi,.92,.60,travel
+Zindagi Ke Safar Mein,Kishore Kumar,Aap Ki Kasam,Rajesh Khanna,Hindi,.15,.26,sad
+Pal Pal Dil Ke Paas,Kishore Kumar,Blackmail,Dharmendra;Rakhee,Hindi,.66,.36,romantic
+O Mere Dil Ke Chain,Kishore Kumar,Mere Jeevan Saathi,Rajesh Khanna,Hindi,.70,.40,romantic;calm
+Dil Chori,Yo Yo Honey Singh;Simar Kaur;Ishers,Sonu Ke Titu Ki Sweety,Kartik Aaryan;Nushrratt Bharuccha,Hindi,.90,.90,dance
+Tera Yaar Hoon Main,Arijit Singh,Sonu Ke Titu Ki Sweety,Kartik Aaryan;Sunny Singh,Hindi,.32,.32,sad
+Bhool Bhulaiyaa 2 Title Track,Neeraj Shridhar,Bhool Bhulaiyaa 2,Kartik Aaryan,Hindi,.86,.88,dance
+Satranga,Arijit Singh,Animal,Ranbir Kapoor;Rashmika Mandanna,Hindi,.26,.40,sad;romantic
+Bhaag D.K. Bose,Ram Sampath,Delhi Belly,Imran Khan,Hindi,.45,.95,angry
+Emosanal Attyachar,Bony Chakravarthy,Dev.D,Abhay Deol,Hindi,.36,.86,angry
+Moh Moh Ke Dhaage,Papon,Dum Laga Ke Haisha,Ayushmann Khurrana;Bhumi Pednekar,Hindi,.66,.30,romantic;calm
+Pani Da Rang,Ayushmann Khurrana,Vicky Donor,Ayushmann Khurrana,Hindi,.46,.36,romantic
+Safarnama,Lucky Ali,Tamasha,Ranbir Kapoor,Hindi,.56,.40,calm;travel
+O Sanam,Lucky Ali,,,Hindi,.50,.40,calm
+Ziddi Dil,Vishal Dadlani,Mary Kom,Priyanka Chopra,Hindi,.66,.95,workout
+Proper Patola,Diljit Dosanjh;Badshah,,,Punjabi,.90,.86,dance
+Lover,Diljit Dosanjh,,,Punjabi,.86,.70,dance
+G.O.A.T.,Diljit Dosanjh,,,Punjabi,.75,.86,workout
+Do You Know,Diljit Dosanjh,,,Punjabi,.75,.60,romantic
+Brown Munde,AP Dhillon;Gurinder Gill;Shinda Kahlon,,,Punjabi,.76,.80,dance
+Excuses,AP Dhillon;Gurinder Gill,,,Punjabi,.36,.58,sad
+Insane,AP Dhillon;Gurinder Gill;Shinda Kahlon,,,Punjabi,.60,.76,dance
+With You,AP Dhillon,,,Punjabi,.74,.44,romantic;calm
+Softly,Karan Aujla;Ikky,,,Punjabi,.86,.76,dance
+Admirin' You,Karan Aujla;Ikky;Preston Pablo,,,Punjabi,.80,.64,romantic
+Lahore,Guru Randhawa,,,Punjabi,.80,.76,dance
+High Rated Gabru,Guru Randhawa,,,Punjabi,.86,.80,dance
+Suit Suit,Guru Randhawa;Arjun,,,Punjabi,.88,.86,dance
+Mann Bharrya,B Praak,,,Punjabi,.10,.36,sad
+Filhall,B Praak,,Akshay Kumar;Nupur Sanon,Punjabi,.14,.36,sad
+Qismat,Ammy Virk,,,Punjabi,.16,.30,sad
+295,Sidhu Moose Wala,,,Punjabi,.26,.60,sad
+So High,Sidhu Moose Wala,,,Punjabi,.50,.86,angry
+Same Beef,Bohemia;Sidhu Moose Wala,,,Punjabi,.42,.90,angry
+Arjan Vailly,Bhupinder Babbal,Animal,Ranbir Kapoor,Punjabi,.35,.96,angry;workout
+Mundian To Bach Ke,Panjabi MC;Labh Janjua,,,Punjabi,.86,.92,dance
+Tunak Tunak Tun,Daler Mehndi,,,Punjabi,.95,.92,dance
+Pasoori,Ali Sethi;Shae Gill,,,Punjabi,.58,.70,dance
+Vaathi Coming,Anirudh Ravichander;Gana Balachandar,Master,Vijay,Tamil,.90,.97,dance
+Arabic Kuthu,Anirudh Ravichander;Jonita Gandhi,Beast,Vijay;Pooja Hegde,Tamil,.92,.95,dance
+Naa Ready,Vijay;Anirudh Ravichander,Leo,Vijay,Tamil,.80,.92,dance
+Aalaporan Thamizhan,Kailash Kher;Sathyaprakash;Deepak;Pooja,Mersal,Vijay,Tamil,.76,.92,workout
+Verithanam,Vijay;Poovaiyar,Bigil,Vijay,Tamil,.80,.93,dance
+Singappenney,A.R. Rahman;Shashaa Tirupati,Bigil,Vijay,Tamil,.62,.80,workout
+Rowdy Baby,Dhanush;Dhee,Maari 2,Dhanush;Sai Pallavi,Tamil,.95,.92,dance
+Why This Kolaveri Di,Dhanush,3,Dhanush;Shruti Haasan,Tamil,.60,.56,
+Idhazhin Oram,Ajesh Ashok;Anirudh Ravichander,3,Dhanush;Shruti Haasan,Tamil,.76,.40,romantic
+Po Nee Po,Mohit Chauhan;Anirudh Ravichander,3,Dhanush;Shruti Haasan,Tamil,.10,.46,sad
+Maruvaarthai,Sid Sriram,Enai Noki Paayum Thota,Dhanush;Megha Akash,Tamil,.36,.30,romantic;sad
+Kannaana Kanney,Sid Sriram,Viswasam,Ajith Kumar,Tamil,.48,.30,calm
+Aaluma Doluma,Anirudh Ravichander;Badshah,Vedalam,Ajith Kumar,Tamil,.86,.96,dance
+Surviva,Anirudh Ravichander;Yogi B,Vivegam,Ajith Kumar,Tamil,.48,.95,angry;workout
+Thalli Pogathey,Sid Sriram,Achcham Yenbadhu Madamaiyada,Silambarasan;Manjima Mohan,Tamil,.52,.50,romantic
+Hukum,Anirudh Ravichander,Jailer,Rajinikanth,Tamil,.45,.96,angry;workout
+Kaavaalaa,Shilpa Rao;Anirudh Ravichander,Jailer,Rajinikanth;Tamannaah,Tamil,.88,.90,dance
+Marana Mass,S.P. Balasubrahmanyam;Anirudh Ravichander,Petta,Rajinikanth,Tamil,.86,.97,dance
+Munbe Vaa,Shreya Ghoshal;Naresh Iyer,Sillunu Oru Kaadhal,Suriya;Bhumika Chawla,Tamil,.74,.36,romantic
+New York Nagaram,A.R. Rahman,Sillunu Oru Kaadhal,Suriya;Jyothika,Tamil,.40,.30,calm;sad
+Nenjukkul Peidhidum,Hariharan;Devan Ekambaram;Prasanna,Vaaranam Aayiram,Suriya;Sameera Reddy,Tamil,.70,.46,romantic
+Adiye Kolluthey,Benny Dayal;Krish;Shruti Haasan,Vaaranam Aayiram,Suriya;Sameera Reddy,Tamil,.86,.80,dance
+Pathala Pathala,Kamal Haasan,Vikram,Kamal Haasan,Tamil,.86,.93,dance
+Enjoy Enjaami,Dhee;Arivu,,,Tamil,.80,.76,dance
+Kanave Kanave,Anirudh Ravichander,David,Vikram,Tamil,.10,.46,sad
+Vaseegara,Bombay Jayashri,Minnale,R. Madhavan;Reemma Sen,Tamil,.62,.30,romantic;calm
+Evano Oruvan,Swarnalatha,Alaipayuthey,R. Madhavan;Shalini,Tamil,.20,.26,sad
+Pachai Nirame,Hariharan;Clinton Cerejo,Alaipayuthey,R. Madhavan;Shalini,Tamil,.76,.44,romantic;calm
+Naatu Naatu,Rahul Sipligunj;Kaala Bhairava,RRR,Jr NTR;Ram Charan,Telugu,.95,.98,dance
+Butta Bomma,Armaan Malik,Ala Vaikunthapurramuloo,Allu Arjun;Pooja Hegde,Telugu,.88,.70,romantic;dance
+Ramuloo Ramulaa,Anurag Kulkarni;Mangli,Ala Vaikunthapurramuloo,Allu Arjun;Pooja Hegde,Telugu,.90,.90,dance
+Samajavaragamana,Sid Sriram,Ala Vaikunthapurramuloo,Allu Arjun;Pooja Hegde,Telugu,.76,.50,romantic
+Srivalli,Sid Sriram,Pushpa: The Rise,Allu Arjun;Rashmika Mandanna,Telugu,.66,.46,romantic
+Oo Antava,Indravathi Chauhan,Pushpa: The Rise,Allu Arjun;Samantha,Telugu,.76,.82,dance
+Eyy Bidda Idhi Naa Adda,Nakash Aziz,Pushpa: The Rise,Allu Arjun,Telugu,.50,.93,angry;workout
+Inkem Inkem Inkem Kaavaale,Sid Sriram,Geetha Govindam,Vijay Deverakonda;Rashmika Mandanna,Telugu,.76,.40,romantic
+Nee Neeli Kannullona,Gowtham Bharadwaj,Dear Comrade,Vijay Deverakonda;Rashmika Mandanna,Telugu,.56,.30,romantic;calm
+Telisiney Na Nuvvey,L.V. Revanth,Arjun Reddy,Vijay Deverakonda,Telugu,.14,.60,sad;angry
+Saahore Baahubali,Daler Mehndi;M.M. Keeravani,Baahubali 2: The Conclusion,Prabhas,Telugu,.76,.95,workout
+Dandaalayyaa,Kaala Bhairava,Baahubali 2: The Conclusion,Prabhas,Telugu,.20,.50,sad
+Dheevara,Ramya Behara;Deepu,Baahubali: The Beginning,Prabhas;Tamannaah,Telugu,.70,.76,workout
+Rangamma Mangamma,M.M. Manasi,Rangasthalam,Ram Charan;Samantha,Telugu,.86,.76,dance
+Yentha Sakkagunnave,Devi Sri Prasad,Rangasthalam,Ram Charan;Samantha,Telugu,.76,.44,romantic
+Vachinde,Madhu Priya;Ramky,Fidaa,Varun Tej;Sai Pallavi,Telugu,.90,.86,dance
+Mind Block,Blaaze;Ranina Reddy,Sarileru Neekevvaru,Mahesh Babu;Rashmika Mandanna,Telugu,.86,.95,dance
+Kalaavathi,Sid Sriram,Sarkaru Vaari Paata,Mahesh Babu;Keerthy Suresh,Telugu,.76,.50,romantic
+Vachaadayyo Saami,Kailash Kher;Divya Kumar,Bharat Ane Nenu,Mahesh Babu,Telugu,.76,.86,dance
+Kevvu Keka,Mamta Sharma;Murali,Gabbar Singh,Pawan Kalyan,Telugu,.86,.90,dance
+Chuttamalle,Shilpa Rao,Devara,Jr NTR;Janhvi Kapoor,Telugu,.78,.60,romantic
+Adiga Adiga,Sid Sriram,Ninnu Kori,Nani;Nivetha Thomas,Telugu,.30,.36,sad;romantic
+Happy,Pharrell Williams,Despicable Me 2,,English,.97,.82,dance
+Blinding Lights,The Weeknd,,,English,.66,.88,dance
+Save Your Tears,The Weeknd,,,English,.45,.74,dance;sad
+Call Out My Name,The Weeknd,,,English,.15,.50,sad
+Starboy,The Weeknd;Daft Punk,,,English,.50,.70,
+Perfect,Ed Sheeran,,,English,.62,.36,romantic
+Shape of You,Ed Sheeran,,,English,.88,.80,dance
+Photograph,Ed Sheeran,,,English,.36,.36,romantic;sad
+Happier,Ed Sheeran,,,English,.20,.30,sad
+Shake It Off,Taylor Swift,,,English,.94,.86,dance
+Love Story,Taylor Swift,,,English,.76,.64,romantic
+All Too Well,Taylor Swift,,,English,.20,.46,sad
+Look What You Made Me Do,Taylor Swift,,,English,.38,.82,angry
+Uptown Funk,Mark Ronson;Bruno Mars,,,English,.95,.92,dance
+Just the Way You Are,Bruno Mars,,,English,.80,.60,romantic
+When I Was Your Man,Bruno Mars,,,English,.15,.26,sad
+Lose Yourself,Eminem,8 Mile,Eminem,English,.42,.92,workout;angry
+Till I Collapse,Eminem;Nate Dogg,,,English,.34,.92,angry;workout
+Not Afraid,Eminem,,,English,.56,.88,workout
+Mockingbird,Eminem,,,English,.16,.46,sad
+Viva la Vida,Coldplay,,,English,.66,.76,
+Fix You,Coldplay,,,English,.26,.36,sad;calm
+Yellow,Coldplay,,,English,.60,.50,romantic
+Paradise,Coldplay,,,English,.50,.60,
+Believer,Imagine Dragons,,,English,.46,.92,angry;workout
+Thunder,Imagine Dragons,,,English,.76,.80,workout
+Demons,Imagine Dragons,,,English,.26,.60,sad
+Love Yourself,Justin Bieber,,,English,.40,.36,calm
+Peaches,Justin Bieber;Daniel Caesar;Giveon,,,English,.80,.60,romantic
+Levitating,Dua Lipa,,,English,.92,.86,dance
+Don't Start Now,Dua Lipa,,,English,.86,.86,dance
+Someone Like You,Adele,,,English,.15,.30,sad
+Weightless,Marconi Union,,,English,.50,.06,calm
+Here Comes the Sun,The Beatles,,,English,.88,.44,calm
+Three Little Birds,Bob Marley & The Wailers,,,English,.90,.44,calm
+In the End,Linkin Park,,,English,.22,.88,angry
+Numb,Linkin Park,,,English,.16,.88,angry;sad
+Eye of the Tiger,Survivor,Rocky III,Sylvester Stallone,English,.74,.92,workout
+Can't Stop the Feeling!,Justin Timberlake,Trolls,,English,.95,.86,dance
+Don't Stop Me Now,Queen,,,English,.92,.92,dance
+Salaam Rocky Bhai,Vijay Prakash;Santhosh Venky,K.G.F: Chapter 1,Yash,Kannada,.56,.95,workout
+Toofan,Santhosh Venky,K.G.F: Chapter 2,Yash,Kannada,.45,.95,workout;angry
+Varaha Roopam,Sai Vignesh,Kantara,Rishab Shetty,Kannada,.52,.62,calm
+Singara Siriye,Vijay Prakash;Ananya Bhat,Kantara,Rishab Shetty;Sapthami Gowda,Kannada,.80,.52,romantic
+Belageddu,Vijay Prakash,Kirik Party,Rakshit Shetty;Rashmika Mandanna,Kannada,.88,.70,romantic
+Bombe Helutaite,Vijay Prakash,Raajakumara,Puneeth Rajkumar,Kannada,.50,.40,calm
+Anisuthide,Sonu Nigam,Mungaru Male,Ganesh;Pooja Gandhi,Kannada,.76,.40,romantic
+Ninnindale,Sonu Nigam,Milana,Puneeth Rajkumar,Kannada,.66,.40,romantic
+Chuttu Chuttu,Ravindra Soragavi;Shamitha Malnad,Raambo 2,Sharan;Ashika Ranganath,Kannada,.90,.93,dance
+Ra Ra Rakkamma,Nakash Aziz;Sunidhi Chauhan,Vikrant Rona,Sudeep;Jacqueline Fernandez,Kannada,.88,.92,dance
+Jimikki Kammal,Vineeth Sreenivasan;Renjith Unni,Velipadinte Pusthakam,Mohanlal,Malayalam,.94,.92,dance
+Malare,Vijay Yesudas,Premam,Nivin Pauly;Sai Pallavi,Malayalam,.70,.36,romantic
+Aluva Puzha,Vineeth Sreenivasan,Premam,Nivin Pauly,Malayalam,.72,.42,romantic;calm
+Darshana,Hesham Abdul Wahab;Darshana Rajendran,Hridayam,Pranav Mohanlal;Darshana Rajendran,Malayalam,.70,.46,romantic
+Onakka Munthiri,Divya Vineeth,Hridayam,Pranav Mohanlal;Kalyani Priyadarshan,Malayalam,.80,.40,calm;romantic
+Parudeesa,Sreenath Bhasi,Bheeshma Parvam,Mammootty,Malayalam,.86,.76,dance
+Illuminati,Dabzee,Aavesham,Fahadh Faasil,Malayalam,.74,.95,dance;workout
+Cherathukal,Sithara Krishnakumar;Sushin Shyam,Kumbalangi Nights,Fahadh Faasil;Shane Nigam,Malayalam,.36,.20,calm;sad
+Appangal Embadum,Anna Katharina Valayil,Ustad Hotel,Dulquer Salmaan;Nithya Menen,Malayalam,.88,.76,dance
+Chundari Penne,Dulquer Salmaan,Charlie,Dulquer Salmaan;Parvathy Thiruvothu,Malayalam,.86,.66,romantic
+Pularikalo,Shakthisree Gopalan;Mohammed Maqbool Mansoor,Charlie,Dulquer Salmaan;Parvathy Thiruvothu,Malayalam,.66,.36,calm
+Manavalan Thug,Dabzee;SA,Thallumaala,Tovino Thomas,Malayalam,.72,.95,workout;angry
+Despacito,Luis Fonsi;Daddy Yankee,,,Spanish,.90,.82,dance;romantic
+Chantaje,Shakira;Maluma,,,Spanish,.82,.78,dance
+Bailando,Enrique Iglesias;Descemer Bueno;Gente de Zona,,,Spanish,.93,.86,dance
+El Perdón,Nicky Jam;Enrique Iglesias,,,Spanish,.38,.64,sad
+Mi Gente,J Balvin;Willy William,,,Spanish,.88,.93,dance
+Tití Me Preguntó,Bad Bunny,,,Spanish,.76,.88,dance
+Ojitos Lindos,Bad Bunny;Bomba Estéreo,,,Spanish,.76,.60,romantic
+Yonaguni,Bad Bunny,,,Spanish,.44,.60,sad
+Amorfoda,Bad Bunny,,,Spanish,.10,.30,sad
+Malamente,Rosalía,,,Spanish,.42,.66,angry
+Despechá,Rosalía,,,Spanish,.90,.86,dance
+La Camisa Negra,Juanes,,,Spanish,.60,.72,dance
+Vivir Mi Vida,Marc Anthony,,,Spanish,.95,.88,dance
+Chan Chan,Buena Vista Social Club,,,Spanish,.60,.40,calm
+Boy With Luv,BTS;Halsey,,,Korean,.92,.82,dance;romantic
+Spring Day,BTS,,,Korean,.26,.50,sad;calm
+Fake Love,BTS,,,Korean,.20,.72,sad
+DNA,BTS,,,Korean,.86,.86,dance
+Mic Drop,BTS,,,Korean,.50,.95,angry;workout
+Life Goes On,BTS,,,Korean,.52,.40,calm
+DDU-DU DDU-DU,BLACKPINK,,,Korean,.60,.90,dance;workout
+How You Like That,BLACKPINK,,,Korean,.55,.92,dance;angry
+As If It's Your Last,BLACKPINK,,,Korean,.88,.88,dance;romantic
+Stay,BLACKPINK,,,Korean,.30,.36,sad;calm
+Through the Night,IU,,,Korean,.56,.16,calm;romantic
+Good Day,IU,,,Korean,.86,.70,
+God's Menu,Stray Kids,,,Korean,.50,.97,angry;workout
+MANIAC,Stray Kids,,,Korean,.46,.90,angry
+Hype Boy,NewJeans,,,Korean,.86,.76,dance
+Ditto,NewJeans,,,Korean,.50,.60,calm
+Super Shy,NewJeans,,,Korean,.86,.80,dance
+Love Shot,EXO,,,Korean,.50,.70,
+Growl,EXO,,,Korean,.62,.80,dance
+Gangnam Style,PSY,,,Korean,.95,.96,dance
